@@ -1,0 +1,12 @@
+{
+  "copper_1hour_masses_g": {
+    "I=0.5A": 0.5927,
+    "I=1.0A": 1.1855,
+    "I=2.0A": 2.371
+  },
+  "monte_carlo": {
+    "N": 10000,
+    "max_mass_additivity_error": 7.105427357601002e-15,
+    "max_energy_identity_error": 2.9103830456733704e-11
+  }
+}
